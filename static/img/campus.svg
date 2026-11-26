@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Ilustración de un campus universitario">
+  <rect width="640" height="420" fill="#E7F0EA"/>
+  <circle cx="520" cy="92" r="46" fill="#F1F4C9"/>
+  <path d="M0 250 Q120 200 240 236 T480 222 T640 236 V420 H0 Z" fill="#CFE2D6"/>
+  <!-- Edificio principal -->
+  <rect x="150" y="120" width="300" height="190" rx="6" fill="#0F5C40"/>
+  <rect x="150" y="120" width="300" height="26" rx="6" fill="#0B4A33"/>
+  <rect x="270" y="88" width="60" height="40" rx="4" fill="#0B4A33"/>
+  <rect x="282" y="98" width="36" height="22" rx="3" fill="#C9D225"/>
+  <g fill="#C9D225" opacity=".9">
+    <rect x="172" y="164" width="34" height="24" rx="3"/><rect x="218" y="164" width="34" height="24" rx="3"/>
+    <rect x="264" y="164" width="34" height="24" rx="3"/><rect x="310" y="164" width="34" height="24" rx="3"/>
+    <rect x="356" y="164" width="34" height="24" rx="3"/><rect x="402" y="164" width="34" height="24" rx="3"/>
+  </g>
+  <g fill="#9FC2AE">
+    <rect x="172" y="204" width="34" height="24" rx="3"/><rect x="218" y="204" width="34" height="24" rx="3"/>
+    <rect x="356" y="204" width="34" height="24" rx="3"/><rect x="402" y="204" width="34" height="24" rx="3"/>
+    <rect x="172" y="244" width="34" height="24" rx="3"/><rect x="218" y="244" width="34" height="24" rx="3"/>
+    <rect x="356" y="244" width="34" height="24" rx="3"/><rect x="402" y="244" width="34" height="24" rx="3"/>
+  </g>
+  <rect x="270" y="214" width="60" height="96" rx="4" fill="#F4F6F1"/>
+  <rect x="298" y="214" width="4" height="96" fill="#0B4A33"/>
+  <!-- Bloque lateral -->
+  <rect x="460" y="190" width="120" height="120" rx="6" fill="#16875A"/>
+  <g fill="#E7F0EA"><rect x="476" y="208" width="24" height="18" rx="2"/><rect x="510" y="208" width="24" height="18" rx="2"/><rect x="544" y="208" width="24" height="18" rx="2"/>
+  <rect x="476" y="240" width="24" height="18" rx="2"/><rect x="510" y="240" width="24" height="18" rx="2"/><rect x="544" y="240" width="24" height="18" rx="2"/></g>
+  <rect x="60" y="210" width="80" height="100" rx="6" fill="#16875A"/>
+  <g fill="#E7F0EA"><rect x="74" y="226" width="22" height="16" rx="2"/><rect x="104" y="226" width="22" height="16" rx="2"/><rect x="74" y="256" width="22" height="16" rx="2"/><rect x="104" y="256" width="22" height="16" rx="2"/></g>
+  <!-- Plazoleta y árboles -->
+  <rect x="0" y="306" width="640" height="114" fill="#B8D3C3"/>
+  <path d="M270 306 L330 306 L380 420 L220 420 Z" fill="#F4F6F1"/>
+  <g>
+    <rect x="34" y="276" width="6" height="34" fill="#0B4A33"/><circle cx="37" cy="268" r="22" fill="#1E8A5F"/>
+    <rect x="600" y="270" width="6" height="40" fill="#0B4A33"/><circle cx="603" cy="260" r="26" fill="#1E8A5F"/>
+    <rect x="186" y="300" width="5" height="26" fill="#0B4A33"/><circle cx="188" cy="294" r="16" fill="#C9D225"/>
+    <rect x="420" y="300" width="5" height="26" fill="#0B4A33"/><circle cx="422" cy="294" r="16" fill="#C9D225"/>
+  </g>
+  <!-- Personas -->
+  <g fill="#14261E">
+    <circle cx="248" cy="352" r="7"/><rect x="242" y="360" width="12" height="26" rx="5"/>
+    <circle cx="360" cy="366" r="7"/><rect x="354" y="374" width="12" height="26" rx="5"/>
+  </g>
+  <g fill="#C9D225"><rect x="254" y="364" width="9" height="12" rx="2"/></g>
+</svg>

@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="ConectaUTS: servicios estudiantiles de la UTS con el asistente Conecta AI." />
+  <title>ConectaUTS – Servicios para estudiantes</title>
+  <link rel="icon" href="/static/img/img1.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <!-- ===== Barra superior ===== -->
+  <header class="topbar">
+    <a href="#inicio" class="logo-area" aria-label="ConectaUTS, ir al inicio">
+      <img src="/static/img/img1.png" alt="" class="header-logo" onerror="this.remove()">
+      <span class="brand-stack">
+        <span class="brand-name">Conecta<strong>UTS</strong></span>
+        <span class="brand-sub">Institución Universitaria Tecnológica de Santander</span>
+      </span>
+    </a>
+    <div class="auth-area">
+      <span class="role-pill" id="role-pill" hidden><i class="fa-solid fa-shield-halved"></i> Administrativo</span>
+      <button id="btn-show-login" class="btn-portal"><i class="fa-regular fa-user"></i> Iniciar sesión</button>
+      <button class="user-profile" id="user-profile-btn" hidden aria-label="Abrir mi cuenta">
+        <span class="user-info">
+          <span class="user-name" id="display-name"></span>
+          <span class="user-career" id="display-career"></span>
+        </span>
+        <span class="avatar" id="user-initial"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <!-- ===== Menú lateral ===== -->
+    <aside class="sidebar">
+      <nav class="nav-menu" id="nav-menu" aria-label="Secciones">
+        <a href="#admin" class="nav-item nav-admin" data-section="admin" hidden><i class="fa-solid fa-chart-pie"></i> Panel administrativo</a>
+        <a href="#inicio" class="nav-item" data-section="inicio"><i class="fa-solid fa-house"></i> Inicio</a>
+        <a href="#salud" class="nav-item" data-section="salud"><i class="fa-solid fa-stethoscope"></i> Salud y Bienestar</a>
+        <a href="#academico" class="nav-item" data-section="academico"><i class="fa-solid fa-book-open"></i> Académico</a>
+        <a href="#beneficios" class="nav-item" data-section="beneficios"><i class="fa-solid fa-hand-holding-dollar"></i> Beneficios</a>
+        <a href="#guia" class="nav-item" data-section="guia"><i class="fa-solid fa-map-location-dot"></i> Guía UTS</a>
+        <a href="#solicitudes" class="nav-item nav-student" data-section="solicitudes"><i class="fa-solid fa-clipboard-list"></i> Mis solicitudes</a>
+      </nav>
+      <div class="sidebar-card">
+        <img src="/static/img/img1.png" alt="" onerror="this.remove()">
+        <p class="help-title">¿Prefieres hablar con alguien?</p>
+        <a href="tel:+576076917700"><i class="fa-solid fa-phone"></i> (607) 691 7700</a>
+        <a href="mailto:uts@correo.uts.edu.co"><i class="fa-regular fa-envelope"></i> uts@correo.uts.edu.co</a>
+        <a href="https://www.uts.edu.co/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-globe"></i> uts.edu.co</a>
+      </div>
+    </aside>
+
+    <!-- ===== Contenido ===== -->
+    <main class="main-content" id="main-content">
+      <section id="view-inicio" class="view">
+        <div class="hero">
+          <div class="hero-text">
+            <p class="hero-greeting" id="hero-greeting">Hola, uteísta</p>
+            <h1 class="hero-title">¿Qué necesitas resolver hoy?</h1>
+            <form class="hero-search" id="search-form" role="search">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input type="text" id="search-input" placeholder="Busca un servicio o escribe tu pregunta" aria-label="Buscar servicios o preguntar a Conecta AI" autocomplete="off">
+              <button type="submit" class="hero-submit">Preguntar a Conecta AI</button>
+            </form>
+            <div class="hero-chips">
+              <button type="button" data-ask="¿Cómo funciona la matrícula gratuita?">Matrícula gratuita</button>
+              <button type="button" data-ask="¿Dónde consulto los horarios de tutorías?">Horarios de tutorías</button>
+              <button type="button" data-ask="Necesito apoyo psicológico, ¿a quién acudo?">Apoyo psicológico</button>
+              <button type="button" data-ask="¿Qué carreras ofrece la UTS?">Carreras</button>
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <img src="/static/img/campus.jpg" alt="Campus de la UTS" class="hero-photo" onerror="this.src='/static/img/campus.svg'; this.onerror=null;">
+            <figcaption class="hero-badge">
+              <img src="/static/img/img1.png" alt="" onerror="this.remove()">
+              <span><strong>UTS</strong> Acreditada en alta calidad</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <ul class="facts" aria-label="La UTS en cifras">
+          <li><i class="fa-solid fa-user-graduate"></i><strong>+23.000</strong><span>estudiantes</span></li>
+          <li><i class="fa-solid fa-location-dot"></i><strong>4</strong><span>sedes en Santander</span></li>
+          <li><i class="fa-solid fa-book"></i><strong>+60</strong><span>programas académicos</span></li>
+          <li><i class="fa-solid fa-ticket"></i><strong>98,9 %</strong><span>del pregrado con matrícula gratuita</span></li>
+        </ul>
+
+        <!-- Resumen personal del estudiante (se llena al iniciar sesión) -->
+        <section class="my-summary" id="my-summary" hidden aria-label="Tu resumen"></section>
+
+        <h2 class="list-title">Servicios para estudiantes</h2>
+        <ul class="services-grid" id="services-list">
+          <li class="service-card tone-salud" data-section="salud">
+            <div class="service-art"><i class="fa-solid fa-heart-pulse"></i></div>
+            <div class="service-body">
+              <h3>Salud y Bienestar</h3>
+              <p>Medicina general, odontología y psicología gratuitas en el campus.</p>
+            </div>
+            <div class="service-actions">
+              <button class="btn-action" data-form="salud">Agendar cita</button>
+              <button class="btn-link" data-open="salud">Ver detalles</button>
+            </div>
+          </li>
+          <li class="service-card tone-academico" data-section="academico">
+            <div class="service-art"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="service-body">
+              <h3>Académico</h3>
+              <p>Tutorías con docentes y monitorías con compañeros destacados.</p>
+            </div>
+            <div class="service-actions">
+              <button class="btn-action" data-form="academico">Agendar tutoría</button>
+              <button class="btn-link" data-open="academico">Ver detalles</button>
+            </div>
+          </li>
+          <li class="service-card tone-beneficios" data-section="beneficios">
+            <div class="service-art"><i class="fa-solid fa-hand-holding-dollar"></i></div>
+            <div class="service-body">
+              <h3>Beneficios</h3>
+              <p>Matrícula gratuita, becas por excelencia, auxiliaturas y convenios.</p>
+            </div>
+            <div class="service-actions">
+              <button class="btn-action" data-form="beneficios">Aplicar a subsidio</button>
+              <button class="btn-link" data-open="beneficios">Ver detalles</button>
+            </div>
+          </li>
+          <li class="service-card tone-guia" data-section="guia">
+            <div class="service-art"><i class="fa-solid fa-map-location-dot"></i></div>
+            <div class="service-body">
+              <h3>Guía UTS</h3>
+              <p>Sedes en Bucaramanga, Piedecuesta, Barrancabermeja y Vélez.</p>
+            </div>
+            <div class="service-actions">
+              <button class="btn-action" data-open="guia">Ver sedes</button>
+            </div>
+          </li>
+        </ul>
+        <p class="empty-search" id="empty-search" hidden>Ningún servicio coincide con tu búsqueda. Presiona <strong>Enter</strong> para preguntarle a Conecta AI.</p>
+      </section>
+
+      <!-- Vista de cada sección y del panel administrativo (las genera app.js) -->
+      <section id="view-section" class="view" hidden></section>
+    </main>
+  </div>
+
+  <!-- ===== Chat Conecta AI (desplegable) ===== -->
+  <button id="chat-launcher" class="chat-launcher" aria-controls="chat-panel" aria-expanded="false" aria-label="Abrir Conecta AI">
+    <i class="fa-solid fa-robot" aria-hidden="true"></i>
+    <span class="launcher-tip">Pregúntale a Conecta AI</span>
+    <span class="launcher-dot" id="launcher-dot" hidden></span>
+  </button>
+
+  <section id="chat-panel" class="chat-panel" aria-label="Asistente Conecta AI" hidden>
+    <div class="ai-header">
+      <div class="ai-title">
+        <span class="ai-avatar"><i class="fa-solid fa-robot"></i></span>
+        <div>
+          <span class="ai-name">Conecta AI</span>
+          <small class="ai-status"><span class="dot" id="ai-dot"></span><span id="ai-status-text">Comprobando...</span></small>
+        </div>
+      </div>
+      <div class="ai-header-actions">
+        <button id="clear-chat" class="btn-icon" title="Nueva conversación" aria-label="Nueva conversación"><i class="fa-solid fa-rotate-right"></i></button>
+        <button id="close-chat" class="btn-icon" title="Minimizar" aria-label="Minimizar el chat"><i class="fa-solid fa-chevron-down"></i></button>
+      </div>
+    </div>
+    <div class="ai-context"><i class="fa-solid fa-location-dot"></i> Estás en <span id="ai-context-name">Inicio</span></div>
+    <div class="chat-container" id="chat-container" role="log" aria-live="polite"></div>
+    <div class="chat-suggestions" id="chat-suggestions" aria-label="Preguntas sugeridas"></div>
+    <form id="chat-form" class="chat-form">
+      <textarea id="chat-input" rows="1" maxlength="1500" placeholder="Escribe tu pregunta" aria-label="Tu mensaje"></textarea>
+      <button type="submit" id="send-btn" class="btn-send" aria-label="Enviar"><i class="fa-solid fa-arrow-up"></i></button>
+    </form>
+    <p class="chat-foot">Las respuestas las genera una IA. Confirma los datos importantes en <a href="https://www.uts.edu.co/" target="_blank" rel="noopener noreferrer">uts.edu.co</a>.</p>
+  </section>
+
+  <!-- ===== Ventana: iniciar sesión / crear cuenta ===== -->
+  <div id="login-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="login-title" hidden>
+    <form class="modal-box login-box" id="login-form" novalidate>
+      <img src="/static/img/img1.png" alt="UTS" class="login-logo" onerror="this.remove()">
+      <h2 id="login-title">Inicia sesión</h2>
+      <p id="login-sub" class="modal-desc"></p>
+      <div class="auth-tabs" role="tablist">
+        <button type="button" class="auth-tab" data-mode="login" role="tab">Iniciar sesión</button>
+        <button type="button" class="auth-tab" data-mode="registro" role="tab">Crear cuenta</button>
+      </div>
+      <label class="field only-registro">
+        <span>Nombre completo</span>
+        <input type="text" id="reg-nombre" placeholder="Tu nombre y apellido" autocomplete="name" maxlength="120">
+      </label>
+      <label class="field">
+        <span>Correo institucional</span>
+        <input type="email" id="login-email" placeholder="usuario@correo.uts.edu.co" autocomplete="username">
+      </label>
+      <label class="field">
+        <span>Contraseña</span>
+        <input type="password" id="login-pass" placeholder="Tu contraseña" autocomplete="current-password">
+      </label>
+      <label class="field only-registro">
+        <span>Programa académico <em>(opcional)</em></span>
+        <input type="text" id="reg-programa" list="programas-list" placeholder="Ej. Ingeniería de Sistemas" maxlength="160">
+      </label>
+      <datalist id="programas-list"></datalist>
+      <p id="login-error" class="form-error" role="alert"></p>
+      <button type="submit" id="btn-login" class="btn-primary w-100">Iniciar sesión</button>
+      <div class="quick-access only-login" id="quick-access" hidden>
+        <p class="quick-title"><i class="fa-solid fa-shield-halved"></i> Acceso rápido administrativo</p>
+        <div class="quick-list" id="quick-list"></div>
+        <p class="quick-hint">Elige tu área y escribe la contraseña administrativa.</p>
+      </div>
+      <button type="button" class="btn-ghost w-100" data-close>Cancelar</button>
+    </form>
+  </div>
+
+  <!-- ===== Ventana: formulario de solicitud ===== -->
+  <div id="request-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="request-title" hidden>
+    <form class="modal-box request-box" id="request-form" novalidate>
+      <div class="modal-header">
+        <h3 id="request-title"></h3>
+        <button type="button" class="btn-icon" data-close aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <p class="modal-desc" id="request-desc"></p>
+      <div class="request-fields" id="request-fields"></div>
+      <p id="request-error" class="form-error" role="alert"></p>
+      <div class="request-actions">
+        <button type="button" class="btn-ghost" data-close>Cancelar</button>
+        <button type="submit" class="btn-primary" id="submit-request"></button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ===== Ventana: respuesta administrativa (rechazar / cancelar con observación) ===== -->
+  <div id="decision-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="decision-title" hidden>
+    <form class="modal-box" id="decision-form" novalidate>
+      <div class="modal-header">
+        <h3 id="decision-title"></h3>
+        <button type="button" class="btn-icon" data-close aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <p class="modal-desc" id="decision-desc"></p>
+      <label class="field">
+        <span id="decision-label">Observación para el estudiante</span>
+        <textarea id="decision-note" rows="4" maxlength="500" placeholder="Ej. El horario no está disponible; por favor agenda otro día."></textarea>
+      </label>
+      <p id="decision-error" class="form-error" role="alert"></p>
+      <div class="request-actions">
+        <button type="button" class="btn-ghost" data-close>Volver</button>
+        <button type="submit" class="btn-primary" id="decision-submit"></button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ===== Ventana: mi cuenta ===== -->
+  <div id="account-modal" class="overlay" role="dialog" aria-modal="true" aria-labelledby="account-title" hidden>
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="account-title">Mi cuenta</h3>
+        <button type="button" class="btn-icon" data-close aria-label="Cerrar"><i class="fa-solid fa-xmark"></i></button>
+      </div>
+      <div class="account-box" id="account-box"></div>
+      <button type="button" class="btn-ghost w-100" id="btn-my-requests"></button>
+      <button type="button" class="btn-danger w-100" id="btn-logout">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <script src="/static/knowledge.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
